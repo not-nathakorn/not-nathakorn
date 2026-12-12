@@ -20,6 +20,7 @@ Next.js · React · TypeScript · JavaScript · Node.js · PostgreSQL · Tailwin
 - **M.Ed. in Innovation, Technology & Learning Sciences**, Khon Kaen University (2025-present)
 - **B.Sc. in Information & Communication Technology**, Prince of Songkla University, Hat Yai Campus (2021-2024)
 
-## Links
+## Contact
 
 - Portfolio: https://pph.codex-th.com
+- Email: codex-studio@outlook.com
