@@ -4,7 +4,7 @@
 
 ## Tech stack
 
-Next.js · React · TypeScript · JavaScript · Node.js · PostgreSQL · Tailwind CSS · Python · C++ · Git
+Next.js · React · TypeScript · JavaScript · Node.js · PostgreSQL · Supabase · Tailwind CSS · Swift · Python · C++ · Git
 
 ## Selected work
 
@@ -14,6 +14,16 @@ Next.js · React · TypeScript · JavaScript · Node.js · PostgreSQL · Tailwin
 - **Harngun** (iOS) - split the bill: who pays how much
 - **Class (CodeX-TH)** - online classroom platform for teachers and students
 - **Project Hub** - more projects and details
+
+## How I approach security
+
+When I build on Supabase / PostgreSQL, I try to follow these habits:
+
+- **Least privilege:** each role gets only the access it needs. Public (`anon`) access is removed by default and opened only on purpose.
+- **Row Level Security on every exposed table:** deny by default, and write policies around `auth.uid()` or a role instead of a blanket `true`.
+- **Locked-down functions (RPC):** sensitive functions are callable only by authenticated users or admins, never by anonymous visitors.
+- **Audit trail:** triggers record who changed what, with the old and new values, so changes can be traced back.
+- **Regular re-checks:** I re-run permission and RLS checks every so often, review who has admin access, and look for orphaned foreign-key data.
 
 ## Education
 
