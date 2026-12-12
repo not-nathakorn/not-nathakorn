@@ -4,7 +4,12 @@
 
 ## Tech stack
 
-Next.js · React · TypeScript · JavaScript · Node.js · PostgreSQL · Supabase · Tailwind CSS · Swift · Python · C++ · Git
+- **Web:** HTML · React · Next.js · TypeScript · JavaScript · Tailwind CSS · Node.js
+- **Mobile:** Swift (iOS) · Flutter · Dart
+- **Languages:** C · C++ · C# · Python
+- **Data & backend:** PostgreSQL · Supabase
+- **IoT & embedded:** IoT projects and hands-on microcontroller work
+- **Tools:** Git
 
 ## Selected work
 
