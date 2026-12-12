@@ -15,10 +15,10 @@ Next.js · React · TypeScript · JavaScript · Node.js · PostgreSQL · Tailwin
 - **Class (CodeX-TH)** - online classroom platform for teachers and students
 - **Project Hub** - more projects and details
 
-## Background
+## Education
 
-- Teaching practicum (2026-2027) at Khon Kaen University Demonstration School, Secondary Division
-- B.Sc. in Information and Communication Technology, Prince of Songkla University (TKBS scholarship, Cohort 4)
+- **M.Ed. in Innovation, Technology & Learning Sciences**, Khon Kaen University (2025-present) - PSMT Scholarship, Cohort 23
+- **B.Sc. in Information & Communication Technology**, Prince of Songkla University (2021-2024) - Ton Kla Banburi Scholarship (TKBS), Cohort 4
 
 ## Links
 
