@@ -1,4 +1,4 @@
-# Hi, I'm Na-thakorn Phikromsuk 👋
+# Hi, I'm N'Not Na-thakorn 👋
 
 **Full-Stack Developer** building apps and web platforms that solve real-world problems.
 
