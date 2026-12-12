@@ -7,9 +7,9 @@
 - **Web:** HTML · React · Next.js · TypeScript · JavaScript · Tailwind CSS · Node.js
 - **Mobile:** Swift (iOS) · Flutter · Dart
 - **Languages:** C · C++ · C# · Python
-- **Data & backend:** PostgreSQL · Supabase
+- **Data & backend:** PostgreSQL · MySQL · Supabase · XAMPP / MAMP (local dev)
 - **IoT & embedded:** IoT projects and hands-on microcontroller work
-- **Tools:** Git
+- **Tools:** Git · GitHub · GitLab · Google Colab
 
 ## Selected work
 
@@ -18,17 +18,18 @@
 - **Mekha Space** (iOS)
 - **Harngun** (iOS) - split the bill: who pays how much
 - **Class (CodeX-TH)** - online classroom platform for teachers and students
+- **Blood Stack** - platform for recording and tracking blood donation history
 - **Project Hub** - more projects and details
 
-## How I approach security
+## Security basics
 
-When I build on Supabase / PostgreSQL, I try to follow these habits:
+When working with databases, I stick to the basics:
 
-- **Least privilege:** each role gets only the access it needs. Public (`anon`) access is removed by default and opened only on purpose.
-- **Row Level Security on every exposed table:** deny by default, and write policies around `auth.uid()` or a role instead of a blanket `true`.
-- **Locked-down functions (RPC):** sensitive functions are callable only by authenticated users or admins, never by anonymous visitors.
-- **Audit trail:** triggers record who changed what, with the old and new values, so changes can be traced back.
-- **Regular re-checks:** I re-run permission and RLS checks every so often, review who has admin access, and look for orphaned foreign-key data.
+- Give each role only the access it needs (least privilege)
+- Turn on Row Level Security and deny by default
+- Keep sensitive functions away from anonymous users
+- Keep an audit log of changes
+- Re-check permissions regularly
 
 ## Education
 
