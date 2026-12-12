@@ -17,8 +17,8 @@ Next.js · React · TypeScript · JavaScript · Node.js · PostgreSQL · Tailwin
 
 ## Education
 
-- **M.Ed. in Innovation, Technology & Learning Sciences**, Khon Kaen University (2025-present) - PSMT Scholarship, Cohort 23
-- **B.Sc. in Information & Communication Technology**, Prince of Songkla University (2021-2024) - Ton Kla Banburi Scholarship (TKBS), Cohort 4
+- **M.Ed. in Innovation, Technology & Learning Sciences**, Khon Kaen University (2025-present)
+- **B.Sc. in Information & Communication Technology**, Prince of Songkla University (2021-2024)
 
 ## Links
 
